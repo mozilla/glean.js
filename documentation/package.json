@@ -16,7 +16,7 @@
     "@astrojs/svelte": "^5.2.0",
     "@mozilla/glean": "^5.0.0",
     "astro": "^4.3.5",
-    "gh-pages": "^6.1.1",
+    "gh-pages": "^6.3.0",
     "sharp": "^0.32.5",
     "svelte": "^4.2.12",
     "svelte-highlight": "^7.6.0",
