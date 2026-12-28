@@ -24,7 +24,7 @@ such as ping encryption or the experiments API.
 Any feature that fits this description i.e. a feature that may only be useful to a parcel of the users,
 should be implemented as a plugin on the Glean JavaScript SDK.
 
-See more about the plugins on the [Plugins and Events documentation](../plugins-events.md).
+See more about the plugins on the [Plugins and Events documentation](./plugins-events.md).
 
 ### Anything that can be opt-in should be
 
